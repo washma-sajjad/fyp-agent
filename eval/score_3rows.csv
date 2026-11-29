@@ -1,0 +1,25 @@
+model,field,agent,key,result,confidence
+M003,weights.pass,True,Yes,match,medium
+M003,weights.link,https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0,https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0,match,medium
+M003,data.pass,False,Yes,MISMATCH,low
+M003,data.link,,https://github.com/YunxiaoRen/ML-iAMR,MISMATCH,low
+M003,licence.spdx,MIT,MIT,match,high
+M003,licence.pass,True,Yes,match,high
+M003,published.pass,False,Conference paper,MISMATCH,high
+M003,published.doi,10.1145/3773656.3773682,10.1145/3773656.3773682,match,
+M009,weights.pass,True,Yes,match,medium
+M009,weights.link,macrel/data/models/AMP.onnx.gz,https://github.com/BigDataBiology/macrel/raw/refs/heads/main/macrel/data/models/AMP.onnx.gz,match,medium
+M009,data.pass,False,Yes,MISMATCH,low
+M009,data.link,,https://github.com/BigDataBiology/macrel2020benchmark,MISMATCH,low
+M009,licence.spdx,MIT,MIT,match,medium
+M009,licence.pass,True,Partial,n/a,medium
+M009,published.pass,True,Peer-reviewed (journal),match,high
+M009,published.doi,10.7717/peerj.10555,10.7717/peerj.10555,match,
+M013,weights.pass,True,Yes,match,medium
+M013,weights.link,models_class1_presentation.20200611.tar.bz2,https://github.com/openvax/mhcflurry/releases/download/pre-2.0/models_class1_presentation.20200611.tar.bz2,match,medium
+M013,data.pass,True,Yes,match,medium
+M013,data.link,https://github.com/openvax/mhcflurry/releases/tag/pre-2.0,https://github.com/openvax/mhcflurry/releases/tag/pre-2.0,match,medium
+M013,licence.spdx,Apache-2.0,Apache-2.0,match,high
+M013,licence.pass,True,Partial,n/a,high
+M013,published.pass,True,Peer-reviewed (journal),match,high
+M013,published.doi,10.1016/j.cels.2020.06.010,10.1016/j.cels.2020.06.010,match,

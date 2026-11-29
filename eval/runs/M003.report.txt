@@ -1,0 +1,24 @@
+
+=== CHECKPOINT 1: gate report ===
+gate      pass  conf    value / evidence
+weights   YES   medium  AMR_cnn1d_model_CIP.keras
+                        https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0
+                        why: weights from release v1.0.0 (2025-09-26): last release on or before the publication date (2026-01-25)
+data      NO    low     None
+                        https://github.com/Saiful185/AMR-EnsembleNet
+licence   YES   high    MIT
+                        https://github.com/Saiful185/AMR-EnsembleNet/blob/7d7ed3631a0bfc55e3afaa44b0a08d7249640995/LICENSE
+published NO    high    proceedings-article (ACM, 2026)
+                        https://doi.org/10.1145/3773656.3773682
+
+licence SPDX: MIT
+repo pinned at commit: 7d7ed3631a0bfc55e3afaa44b0a08d7249640995
+downloads (staged, not executed):
+notes:
+  - weights from release v1.0.0 (2025-09-26): last release on or before the publication date (2026-01-25)
+  - other weight-like files: AMR_cnn1d_model_CTX.keras, AMR_cnn1d_model_CTZ.keras, AMR_cnn1d_model_GEN.keras, AMR_RF_model_CIP.pkl, AMR_RF_model_CTX.pkl
+  - no data found in the repo or README; check the paper's data availability statement
+
+(no terminal attached: decision recorded as PENDING, pipeline stops)
+
+log: /home/wshm4s/fyp/agent/logs/20261129T111442Z_stage_0d8cff.jsonl

@@ -1,0 +1,78 @@
+{
+  "gates": {
+    "weights": {
+      "pass": true,
+      "value": "macrel/data/models/AMP.onnx.gz",
+      "evidence_url": "https://github.com/BigDataBiology/macrel/blob/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/macrel/data/models/AMP.onnx.gz",
+      "confidence": "medium"
+    },
+    "data": {
+      "pass": false,
+      "value": null,
+      "evidence_url": "https://github.com/BigDataBiology/macrel",
+      "confidence": "low"
+    },
+    "licence": {
+      "pass": true,
+      "value": "MIT",
+      "evidence_url": "https://github.com/BigDataBiology/macrel/blob/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/LICENSE",
+      "confidence": "medium"
+    },
+    "published": {
+      "pass": true,
+      "value": "PeerJ 2020",
+      "evidence_url": "https://doi.org/10.7717/peerj.10555",
+      "confidence": "high"
+    }
+  },
+  "licence_spdx": "MIT",
+  "links": {
+    "weights": [
+      {
+        "source": "repo",
+        "path": "macrel/data/models/AMP.onnx.gz",
+        "url": "https://raw.githubusercontent.com/BigDataBiology/macrel/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/macrel/data/models/AMP.onnx.gz",
+        "evidence_url": "https://github.com/BigDataBiology/macrel/blob/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/macrel/data/models/AMP.onnx.gz",
+        "bytes": 1774724,
+        "score": 3,
+        "released": null
+      },
+      {
+        "source": "repo",
+        "path": "macrel/data/models/Hemo.onnx.gz",
+        "url": "https://raw.githubusercontent.com/BigDataBiology/macrel/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/macrel/data/models/Hemo.onnx.gz",
+        "evidence_url": "https://github.com/BigDataBiology/macrel/blob/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/macrel/data/models/Hemo.onnx.gz",
+        "bytes": 57537,
+        "score": 3,
+        "released": null
+      }
+    ],
+    "data": [],
+    "licence": "https://github.com/BigDataBiology/macrel/blob/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/LICENSE",
+    "paper": "https://doi.org/10.7717/peerj.10555"
+  },
+  "downloads": [],
+  "paper": {
+    "doi": "10.7717/peerj.10555",
+    "type": "journal-article",
+    "journal": "PeerJ",
+    "journal_short": "PeerJ",
+    "year": 2020,
+    "date": "2020-12-18",
+    "title": "Macrel: antimicrobial peptide screening in genomes and metagenomes",
+    "publisher": "PeerJ",
+    "statement_check": "not needed"
+  },
+  "repo": {
+    "url": "https://github.com/BigDataBiology/macrel",
+    "default_branch": "main",
+    "commit": "d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e",
+    "archived": false
+  },
+  "staging_dir": null,
+  "notes": [
+    "other weight-like files: macrel/data/models/Hemo.onnx.gz",
+    "no data found in the repo or README; check the paper's data availability statement",
+    "GitHub could not identify LICENSE; its text matches the standard MIT wording (text match, not an official detection; check by hand)"
+  ]
+}

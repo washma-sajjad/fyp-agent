@@ -1,0 +1,22 @@
+
+=== CHECKPOINT 1: gate report ===
+gate      pass  conf    value / evidence
+weights   YES   high    src/GMWI2/GMWI2_databases/GMWI2_model.joblib
+                        https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/src/GMWI2/GMWI2_databases/GMWI2_model.joblib
+data      YES   high    manuscript/data.zip
+                        https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript/data.zip
+licence   YES   high    MIT
+                        https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/LICENSE
+published YES   high    Nat Commun 2024
+                        https://doi.org/10.1038/s41467-024-51651-9
+
+licence SPDX: MIT
+repo pinned at commit: 9850ec74d9ba88c2589cf3e25696b14a846acda2
+downloads (staged, not executed):
+notes:
+  - other weight-like files: manuscript_raw/output/models/gmhi2_model.joblib, manuscript_raw/output/models/gmhi_model.joblib
+  - other data-like files: manuscript/Test_dataset_metaphlan3.csv
+
+(no terminal attached: decision recorded as PENDING, pipeline stops)
+
+log: /home/wshm4s/fyp/agent/logs/20261129T112223Z_stage_a1e7f6.jsonl

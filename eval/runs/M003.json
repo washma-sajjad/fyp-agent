@@ -1,0 +1,106 @@
+{
+  "gates": {
+    "weights": {
+      "pass": true,
+      "value": "AMR_cnn1d_model_CIP.keras",
+      "evidence_url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0",
+      "confidence": "medium",
+      "reason": "weights from release v1.0.0 (2025-09-26): last release on or before the publication date (2026-01-25)"
+    },
+    "data": {
+      "pass": false,
+      "value": null,
+      "evidence_url": "https://github.com/Saiful185/AMR-EnsembleNet",
+      "confidence": "low"
+    },
+    "licence": {
+      "pass": true,
+      "value": "MIT",
+      "evidence_url": "https://github.com/Saiful185/AMR-EnsembleNet/blob/7d7ed3631a0bfc55e3afaa44b0a08d7249640995/LICENSE",
+      "confidence": "high"
+    },
+    "published": {
+      "pass": false,
+      "value": "proceedings-article (ACM, 2026)",
+      "evidence_url": "https://doi.org/10.1145/3773656.3773682",
+      "confidence": "high"
+    }
+  },
+  "licence_spdx": "MIT",
+  "links": {
+    "weights": [
+      {
+        "source": "release v1.0.0",
+        "path": "AMR_cnn1d_model_CIP.keras",
+        "url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/download/v1.0.0/AMR_cnn1d_model_CIP.keras",
+        "evidence_url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0",
+        "bytes": 3118769,
+        "score": 6,
+        "released": "2025-09-26"
+      },
+      {
+        "source": "release v1.0.0",
+        "path": "AMR_cnn1d_model_CTX.keras",
+        "url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/download/v1.0.0/AMR_cnn1d_model_CTX.keras",
+        "evidence_url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0",
+        "bytes": 3118769,
+        "score": 6,
+        "released": "2025-09-26"
+      },
+      {
+        "source": "release v1.0.0",
+        "path": "AMR_cnn1d_model_CTZ.keras",
+        "url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/download/v1.0.0/AMR_cnn1d_model_CTZ.keras",
+        "evidence_url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0",
+        "bytes": 3118769,
+        "score": 6,
+        "released": "2025-09-26"
+      },
+      {
+        "source": "release v1.0.0",
+        "path": "AMR_cnn1d_model_GEN.keras",
+        "url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/download/v1.0.0/AMR_cnn1d_model_GEN.keras",
+        "evidence_url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0",
+        "bytes": 3118769,
+        "score": 6,
+        "released": "2025-09-26"
+      },
+      {
+        "source": "release v1.0.0",
+        "path": "AMR_RF_model_CIP.pkl",
+        "url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/download/v1.0.0/AMR_RF_model_CIP.pkl",
+        "evidence_url": "https://github.com/Saiful185/AMR-EnsembleNet/releases/tag/v1.0.0",
+        "bytes": 4879318,
+        "score": 6,
+        "released": "2025-09-26"
+      }
+    ],
+    "data": [],
+    "licence": "https://github.com/Saiful185/AMR-EnsembleNet/blob/7d7ed3631a0bfc55e3afaa44b0a08d7249640995/LICENSE",
+    "paper": "https://doi.org/10.1145/3773656.3773682"
+  },
+  "downloads": [],
+  "paper": {
+    "doi": "10.1145/3773656.3773682",
+    "type": "proceedings-article",
+    "journal": "Proceedings of the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region",
+    "journal_short": "Proceedings of the Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region",
+    "year": 2026,
+    "date": "2026-01-25",
+    "title": "Fusing Sequence Motifs and Pan-Genomic Features: Antimicrobial Resistance Prediction using an Explainable Lightweight 1D CNN - XGBoost Ensemble",
+    "publisher": "ACM",
+    "statement_check": "no open-access full text in Europe PMC"
+  },
+  "repo": {
+    "url": "https://github.com/Saiful185/AMR-EnsembleNet",
+    "default_branch": "main",
+    "commit": "7d7ed3631a0bfc55e3afaa44b0a08d7249640995",
+    "archived": false
+  },
+  "staging_dir": null,
+  "notes": [
+    "weights from release v1.0.0 (2025-09-26): last release on or before the publication date (2026-01-25)",
+    "other weight-like files: AMR_cnn1d_model_CTX.keras, AMR_cnn1d_model_CTZ.keras, AMR_cnn1d_model_GEN.keras, AMR_RF_model_CIP.pkl, AMR_RF_model_CTX.pkl",
+    "no data found in the repo or README; check the paper's data availability statement"
+  ]
+}

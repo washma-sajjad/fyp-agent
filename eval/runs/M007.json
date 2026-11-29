@@ -1,0 +1,105 @@
+{
+  "gates": {
+    "weights": {
+      "pass": true,
+      "value": "src/GMWI2/GMWI2_databases/GMWI2_model.joblib",
+      "evidence_url": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/src/GMWI2/GMWI2_databases/GMWI2_model.joblib",
+      "confidence": "high"
+    },
+    "data": {
+      "pass": true,
+      "value": "manuscript/data.zip",
+      "evidence_url": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript/data.zip",
+      "confidence": "high"
+    },
+    "licence": {
+      "pass": true,
+      "value": "MIT",
+      "evidence_url": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/LICENSE",
+      "confidence": "high"
+    },
+    "published": {
+      "pass": true,
+      "value": "Nat Commun 2024",
+      "evidence_url": "https://doi.org/10.1038/s41467-024-51651-9",
+      "confidence": "high"
+    }
+  },
+  "licence_spdx": "MIT",
+  "links": {
+    "weights": [
+      {
+        "source": "repo",
+        "path": "src/GMWI2/GMWI2_databases/GMWI2_model.joblib",
+        "url": "https://raw.githubusercontent.com/danielchang2002/GMWI2/9850ec74d9ba88c2589cf3e25696b14a846acda2/src/GMWI2/GMWI2_databases/GMWI2_model.joblib",
+        "evidence_url": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/src/GMWI2/GMWI2_databases/GMWI2_model.joblib",
+        "bytes": 435083,
+        "score": 7,
+        "released": null
+      },
+      {
+        "source": "repo",
+        "path": "manuscript_raw/output/models/gmhi2_model.joblib",
+        "url": "https://raw.githubusercontent.com/danielchang2002/GMWI2/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript_raw/output/models/gmhi2_model.joblib",
+        "evidence_url": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript_raw/output/models/gmhi2_model.joblib",
+        "bytes": 435083,
+        "score": 2,
+        "released": null
+      },
+      {
+        "source": "repo",
+        "path": "manuscript_raw/output/models/gmhi_model.joblib",
+        "url": "https://raw.githubusercontent.com/danielchang2002/GMWI2/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript_raw/output/models/gmhi_model.joblib",
+        "evidence_url": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript_raw/output/models/gmhi_model.joblib",
+        "bytes": 236629,
+        "score": 2,
+        "released": null
+      }
+    ],
+    "data": [
+      {
+        "source": "repo",
+        "path": "manuscript/data.zip",
+        "url": "https://raw.githubusercontent.com/danielchang2002/GMWI2/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript/data.zip",
+        "evidence_url": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript/data.zip",
+        "bytes": 13108868,
+        "score": 6,
+        "released": null
+      },
+      {
+        "source": "repo",
+        "path": "manuscript/Test_dataset_metaphlan3.csv",
+        "url": "https://raw.githubusercontent.com/danielchang2002/GMWI2/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript/Test_dataset_metaphlan3.csv",
+        "evidence_url": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/manuscript/Test_dataset_metaphlan3.csv",
+        "bytes": 7051894,
+        "score": 3,
+        "released": null
+      }
+    ],
+    "licence": "https://github.com/danielchang2002/GMWI2/blob/9850ec74d9ba88c2589cf3e25696b14a846acda2/LICENSE",
+    "paper": "https://doi.org/10.1038/s41467-024-51651-9"
+  },
+  "downloads": [],
+  "paper": {
+    "doi": "10.1038/s41467-024-51651-9",
+    "type": "journal-article",
+    "journal": "Nature Communications",
+    "journal_short": "Nat Commun",
+    "year": 2024,
+    "date": "2024-08-28",
+    "title": "Gut Microbiome Wellness Index 2 enhances health status prediction from gut microbiome taxonomic profiles",
+    "publisher": "Springer Science and Business Media LLC",
+    "statement_check": "not needed"
+  },
+  "repo": {
+    "url": "https://github.com/danielchang2002/GMWI2",
+    "default_branch": "main",
+    "commit": "9850ec74d9ba88c2589cf3e25696b14a846acda2",
+    "archived": false
+  },
+  "staging_dir": null,
+  "notes": [
+    "other weight-like files: manuscript_raw/output/models/gmhi2_model.joblib, manuscript_raw/output/models/gmhi_model.joblib",
+    "other data-like files: manuscript/Test_dataset_metaphlan3.csv"
+  ]
+}

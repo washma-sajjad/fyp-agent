@@ -1,0 +1,23 @@
+
+=== CHECKPOINT 1: gate report ===
+gate      pass  conf    value / evidence
+weights   YES   medium  macrel/data/models/AMP.onnx.gz
+                        https://github.com/BigDataBiology/macrel/blob/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/macrel/data/models/AMP.onnx.gz
+data      NO    low     None
+                        https://github.com/BigDataBiology/macrel
+licence   YES   medium  MIT
+                        https://github.com/BigDataBiology/macrel/blob/d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e/LICENSE
+published YES   high    PeerJ 2020
+                        https://doi.org/10.7717/peerj.10555
+
+licence SPDX: MIT
+repo pinned at commit: d2b35eb0e8aa9f57027408b6b72722a9e36f6d5e
+downloads (staged, not executed):
+notes:
+  - other weight-like files: macrel/data/models/Hemo.onnx.gz
+  - no data found in the repo or README; check the paper's data availability statement
+  - GitHub could not identify LICENSE; its text matches the standard MIT wording (text match, not an official detection; check by hand)
+
+(no terminal attached: decision recorded as PENDING, pipeline stops)
+
+log: /home/wshm4s/fyp/agent/logs/20261129T111509Z_stage_fbe651.jsonl
