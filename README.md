@@ -19,6 +19,23 @@ banner row dropped). The first data row is the sheet's worked example and is ski
 .venv/bin/python -I eval/score.py --ids M003 M009 M013 --csv eval/score_3rows.csv
 ```
 
+## How to run the Stage evaluation
+Run from `agent/` after Setup (below). Stage needs network access but no `LLM_API_KEY`.
+
+1. Stage each model and save its output to `eval/runs/` (`< /dev/null` leaves checkpoint 1 as `pending`, so the run doesn't wait for go/no-go):
+```bash
+.venv/bin/python -m agent.tools.stage --paper 10.1145/3773656.3773682 --repo https://github.com/Saiful185/AMR-EnsembleNet --json eval/runs/M003.json < /dev/null > eval/runs/M003.report.txt
+.venv/bin/python -m agent.tools.stage --paper 10.7717/peerj.10555 --repo https://github.com/BigDataBiology/macrel --json eval/runs/M009.json < /dev/null > eval/runs/M009.report.txt
+.venv/bin/python -m agent.tools.stage --paper 10.1016/j.cels.2020.06.010 --repo https://github.com/openvax/mhcflurry --json eval/runs/M013.json < /dev/null > eval/runs/M013.report.txt
+.venv/bin/python -m agent.tools.stage --paper 10.1038/s41467-024-51651-9 --repo https://github.com/danielchang2002/GMWI2 --json eval/runs/M007.json < /dev/null > eval/runs/M007.report.txt
+```
+2. Score them against the answer key (M007 is the control, so score it separately):
+```bash
+.venv/bin/python -I eval/score.py --ids M003 M009 M013 --csv eval/score_3rows.csv
+.venv/bin/python -I eval/score.py --ids M007
+```
+With the committed `eval/runs/` outputs, the result is 17/22 scorable fields (77%) on M003/M009/M013 and 6/6 on M007. You can skip step 1 to re-score those committed outputs without any network access.
+
 ## Setup
 ```bash
 ~/.local/bin/uv venv .venv --python 3.12
